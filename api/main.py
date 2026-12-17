@@ -11,8 +11,7 @@ app = FastAPI(
     version="1.0"
 )
 
-DB_PATH = Path(__file__).resolve().parent / "acc.db"
-
+DB_PATH = Path(__file__).resolve().parent.parent / "acc.db"
 
 # Database helper
 def query(sql, params=()):
