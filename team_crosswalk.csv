@@ -1,0 +1,340 @@
+source,source_name,team_id
+ESPN,Villanova,222
+ESPN,Notre Dame,87
+ESPN,Florida,57
+ESPN,Miami,2390
+ESPN,Duke,150
+ESPN,Army,349
+ESPN,Louisville,97
+ESPN,Chattanooga,236
+ESPN,Clemson,228
+ESPN,Stetson,56
+ESPN,North Carolina,153
+ESPN,Western Carolina,2717
+ESPN,Syracuse,183
+ESPN,New Haven,2441
+ESPN,Pittsburgh,221
+ESPN,Rider,2520
+ESPN,NC State,152
+ESPN,Campbell,2097
+ESPN,SMU,2567
+ESPN,Southern,2582
+ESPN,California,25
+ESPN,Adams State,2001
+ESPN,Wake Forest,154
+ESPN,Maryland Eastern Shore,2379
+ESPN,Florida A&M,50
+ESPN,Florida State,52
+ESPN,Stanford,24
+ESPN,Eastern Washington,331
+ESPN,Virginia,258
+ESPN,Drexel,2182
+ESPN,Virginia Tech,259
+ESPN,Coppin State,2154
+ESPN,Georgia Tech,59
+ESPN,Hampton,2261
+ESPN,Boston College,103
+ESPN,Wagner,2681
+ESPN,Radford,2515
+ESPN,Coastal Carolina,324
+ESPN,Vanderbilt,238
+ESPN,Mercer,2382
+ESPN,Mercyhurst,2385
+ESPN,Central Connecticut,2115
+ESPN,Buffalo,2084
+ESPN,VMI,2678
+ESPN,Northeastern,111
+ESPN,Massachusetts,113
+ESPN,Georgia Southern,290
+ESPN,East Tennessee State,2193
+ESPN,Wofford,2747
+ESPN,American University,44
+ESPN,Troy,2653
+ESPN,Oakland,2473
+ESPN,Morehead State,2413
+ESPN,Arkansas,8
+ESPN,Houston,248
+ESPN,Penn State,213
+ESPN,North Florida,2454
+ESPN,Indiana,84
+ESPN,Eastern Illinois,2197
+ESPN,North Dakota,155
+ESPN,Rice,242
+ESPN,Michigan State,127
+ESPN,Bucknell,2083
+ESPN,Iowa,2294
+ESPN,Eastern Kentucky,2198
+ESPN,Presbyterian,2506
+ESPN,Wyoming,2751
+ESPN,Charleston Southern,2127
+ESPN,Prairie View A&M,2504
+ESPN,USC,30
+ESPN,South Carolina State,2569
+ESPN,SIU Edwardsville,2565
+ESPN,Maryland,120
+ESPN,North Alabama,2453
+ESPN,Texas A&M-Corpus Christi,357
+ESPN,Georgetown,46
+ESPN,Butler,2086
+ESPN,Mount St. Mary's,116
+ESPN,Georgia,61
+ESPN,UNLV,2439
+ESPN,Ball State,2050
+ESPN,UNC Asheville,2427
+ESPN,Southern Utah,253
+ESPN,Utah Tech,3101
+ESPN,Memphis,235
+ESPN,St. John's,2599
+ESPN,New Hampshire,160
+ESPN,The Citadel,2643
+ESPN,Richmond,257
+ESPN,Old Dominion,295
+ESPN,Illinois,356
+ESPN,Norfolk State,2450
+ESPN,Monmouth,2405
+ESPN,Oral Roberts,198
+ESPN,UC Irvine,300
+ESPN,Rutgers,164
+ESPN,Cornell,172
+ESPN,Harvard,108
+ESPN,Auburn,2
+ESPN,Murray State,93
+ESPN,Sacramento State,16
+ESPN,East Texas A&M,2837
+ESPN,Loyola Maryland,2352
+ESPN,Manhattan,2363
+ESPN,Green Bay,2739
+ESPN,Northwestern,77
+ESPN,Central Michigan,2117
+ESPN,South Alabama,6
+ESPN,Marshall,276
+ESPN,Seton Hall,2550
+ESPN,Washington State,265
+ESPN,Lafayette,322
+ESPN,Oklahoma State,197
+ESPN,NJIT,2885
+ESPN,Ole Miss,145
+ESPN,Alabama State,2011
+ESPN,Texas Tech,2641
+ESPN,TCU,2628
+ESPN,Oklahoma,201
+ESPN,Samford,2535
+ESPN,Washington,264
+ESPN,Colorado,38
+ESPN,Marquette,269
+ESPN,UConn,41
+ESPN,UAlbany,399
+ESPN,Utah State,328
+ESPN,Mississippi State,344
+ESPN,Colorado State,36
+ESPN,Saint Louis,139
+ESPN,Michigan,130
+ESPN,LSU,99
+ESPN,UCF,2116
+ESPN,DePaul,305
+ESPN,Xavier,2752
+ESPN,Tennessee,2633
+ESPN,Alabama,333
+ESPN,Cincinnati,2132
+ESPN,West Virginia,277
+ESPN,Creighton,156
+ESPN,Elon,2210
+ESPN,Alcorn State,2016
+ESPN,Stonehill,284
+ESPN,Minnesota,135
+ESPN,West Florida,2697
+ESPN,Portland,2501
+ESPN,Texas,251
+ESPN,Missouri,142
+ESPN,South Carolina,2579
+ESPN,Stephen F. Austin,2617
+ESPN,Kentucky,96
+ESPN,Utah,254
+ESPN,Texas A&M,245
+ESPN,Tarleton State,2627
+ESPN,Dayton,2168
+ESPN,UMass Lowell,2349
+ESPN,Le Moyne,2330
+ESPN,Pacific,279
+ESPN,Bethune-Cookman,2065
+ESPN,Long Island University,112358
+ESPN,Colgate,2142
+ESPN,UTSA,2636
+ESPN,SE Louisiana,2545
+ESPN,UNC Greensboro,2430
+ESPN,George Washington,45
+ESPN,Ohio State,194
+ESPN,UC Riverside,27
+ESPN,Northern Colorado,2458
+ESPN,Gardner-Webb,2241
+ESPN,Canisius,2099
+ESPN,Jacksonville,294
+Torvik,Villanova,222
+Torvik,Notre Dame,87
+Torvik,Florida,57
+Torvik,Miami FL,2390
+Torvik,Duke,150
+Torvik,Army,349
+Torvik,Louisville,97
+Torvik,Chattanooga,236
+Torvik,Clemson,228
+Torvik,Stetson,56
+Torvik,North Carolina,153
+Torvik,Western Carolina,2717
+Torvik,Syracuse,183
+Torvik,New Haven,2441
+Torvik,Pittsburgh,221
+Torvik,Rider,2520
+Torvik,N.C. State,152
+Torvik,Campbell,2097
+Torvik,SMU,2567
+Torvik,Southern,2582
+Torvik,California,25
+Torvik,Wake Forest,154
+Torvik,Maryland Eastern Shore,2379
+Torvik,Florida A&M,50
+Torvik,Florida St.,52
+Torvik,Stanford,24
+Torvik,Eastern Washington,331
+Torvik,Virginia,258
+Torvik,Drexel,2182
+Torvik,Virginia Tech,259
+Torvik,Coppin St.,2154
+Torvik,Georgia Tech,59
+Torvik,Hampton,2261
+Torvik,Boston College,103
+Torvik,Wagner,2681
+Torvik,Radford,2515
+Torvik,Coastal Carolina,324
+Torvik,Vanderbilt,238
+Torvik,Mercer,2382
+Torvik,Mercyhurst,2385
+Torvik,Central Connecticut,2115
+Torvik,Buffalo,2084
+Torvik,VMI,2678
+Torvik,Northeastern,111
+Torvik,Massachusetts,113
+Torvik,Georgia Southern,290
+Torvik,East Tennessee St.,2193
+Torvik,Wofford,2747
+Torvik,American,44
+Torvik,Troy,2653
+Torvik,Oakland,2473
+Torvik,Morehead St.,2413
+Torvik,Arkansas,8
+Torvik,Houston,248
+Torvik,Penn St.,213
+Torvik,North Florida,2454
+Torvik,Indiana,84
+Torvik,Eastern Illinois,2197
+Torvik,North Dakota,155
+Torvik,Rice,242
+Torvik,Michigan St.,127
+Torvik,Bucknell,2083
+Torvik,Iowa,2294
+Torvik,Eastern Kentucky,2198
+Torvik,Presbyterian,2506
+Torvik,Wyoming,2751
+Torvik,Charleston Southern,2127
+Torvik,Prairie View A&M,2504
+Torvik,USC,30
+Torvik,South Carolina St.,2569
+Torvik,SIU Edwardsville,2565
+Torvik,Maryland,120
+Torvik,North Alabama,2453
+Torvik,Texas A&M Corpus Chris,357
+Torvik,Georgetown,46
+Torvik,Butler,2086
+Torvik,Mount St. Mary's,116
+Torvik,Georgia,61
+Torvik,UNLV,2439
+Torvik,Ball St.,2050
+Torvik,UNC Asheville,2427
+Torvik,Southern Utah,253
+Torvik,Utah Tech,3101
+Torvik,Memphis,235
+Torvik,St. John's,2599
+Torvik,New Hampshire,160
+Torvik,The Citadel,2643
+Torvik,Richmond,257
+Torvik,Old Dominion,295
+Torvik,Illinois,356
+Torvik,Norfolk St.,2450
+Torvik,Monmouth,2405
+Torvik,Oral Roberts,198
+Torvik,UC Irvine,300
+Torvik,Rutgers,164
+Torvik,Cornell,172
+Torvik,Harvard,108
+Torvik,Auburn,2
+Torvik,Murray St.,93
+Torvik,Sacramento St.,16
+Torvik,East Texas A&M,2837
+Torvik,Loyola MD,2352
+Torvik,Manhattan,2363
+Torvik,Green Bay,2739
+Torvik,Northwestern,77
+Torvik,Central Michigan,2117
+Torvik,South Alabama,6
+Torvik,Marshall,276
+Torvik,Seton Hall,2550
+Torvik,Washington St.,265
+Torvik,Lafayette,322
+Torvik,Oklahoma St.,197
+Torvik,NJIT,2885
+Torvik,Mississippi,145
+Torvik,Alabama St.,2011
+Torvik,Texas Tech,2641
+Torvik,TCU,2628
+Torvik,Oklahoma,201
+Torvik,Samford,2535
+Torvik,Washington,264
+Torvik,Colorado,38
+Torvik,Marquette,269
+Torvik,Connecticut,41
+Torvik,Albany,399
+Torvik,Utah St.,328
+Torvik,Mississippi St.,344
+Torvik,Colorado St.,36
+Torvik,Saint Louis,139
+Torvik,Michigan,130
+Torvik,LSU,99
+Torvik,UCF,2116
+Torvik,DePaul,305
+Torvik,Xavier,2752
+Torvik,Tennessee,2633
+Torvik,Alabama,333
+Torvik,Cincinnati,2132
+Torvik,West Virginia,277
+Torvik,Creighton,156
+Torvik,Elon,2210
+Torvik,Alcorn St.,2016
+Torvik,Stonehill,284
+Torvik,Minnesota,135
+Torvik,West Florida,2697
+Torvik,Portland,2501
+Torvik,Texas,251
+Torvik,Missouri,142
+Torvik,South Carolina,2579
+Torvik,Stephen F. Austin,2617
+Torvik,Kentucky,96
+Torvik,Utah,254
+Torvik,Texas A&M,245
+Torvik,Tarleton St.,2627
+Torvik,Dayton,2168
+Torvik,UMass Lowell,2349
+Torvik,Le Moyne,2330
+Torvik,Pacific,279
+Torvik,Bethune Cookman,2065
+Torvik,LIU,112358
+Torvik,Colgate,2142
+Torvik,UTSA,2636
+Torvik,Southeastern Louisiana,2545
+Torvik,UNC Greensboro,2430
+Torvik,George Washington,45
+Torvik,Ohio St.,194
+Torvik,UC Riverside,27
+Torvik,Northern Colorado,2458
+Torvik,Gardner Webb,2241
+Torvik,Canisius,2099
+Torvik,Jacksonville,294
