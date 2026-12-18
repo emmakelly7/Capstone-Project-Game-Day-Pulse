@@ -27,14 +27,18 @@ The project uses Python for data extraction and transformation, SQLite for data 
 
 ESPN provides game results, team statistics, player statistics, and box scores. Game timestamps are converted from UTC to Eastern Time.
 
+Our final dataset covers November 1 through December 16, 2026, and contains 46 ESPN scoreboards and 214 game summaries. The final data cutoff was December 16, 2026.
+
 ## Running the Notebook
 
 1. Download the project notebook from this repository.
 2. Open the notebook in Google Colab.
-3. Follow the data collection instructions in the notebook, including uploading the Bart Torvik CSV files when necessary.
-4. Run the cells sequentially from top to bottom.
-5. The pipeline creates and populates the SQLite database, acc.db.
-6. Run the SQL analysis, visualizations, and API testing cells.
+3. Select Runtime → Restart session and run all.
+4. The notebook automatically clones the GitHub repository and accesses the saved raw data using relative file paths. No manual file uploads are required.
+5. The pipeline creates and populates the SQLite database, `acc.db`.
+6. The notebook executes all six SQL analyses, generates the visualizations, and tests the published API.
+
+The notebook has been successfully tested in a fresh Colab runtime, including rebuilding the database from scratch.
 
 ## Database Structure
 
@@ -75,8 +79,8 @@ The project reflection is at the end of the notebook.
 
 ## Presentation Slides
 
-[[ACC Reality Check Presentation](https://docs.google.com/presentation/d/1nZgZzDhpz4AdLkb-lDRaDufbuvbRsBbViWOLdbPoclY/edit)
-](https://docs.google.com/presentation/d/1OwpdpIn0jVSYkHc-CAfSqKI5lP5mM_CH/edit?slide=id.p1#slide=id.p1)
+[ACC Reality Check Presentation](./ACC_Reality_Check_Presentation.pdf)
+
 ## Recorded Presentation
 
 Video link: To be added before final submission.
