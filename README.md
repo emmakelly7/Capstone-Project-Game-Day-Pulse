@@ -75,8 +75,8 @@ The project reflection is at the end of the notebook.
 
 ## Presentation Slides
 
-[ACC Reality Check Presentation](https://docs.google.com/presentation/d/1nZgZzDhpz4AdLkb-lDRaDufbuvbRsBbViWOLdbPoclY/edit)
-
+[[ACC Reality Check Presentation](https://docs.google.com/presentation/d/1nZgZzDhpz4AdLkb-lDRaDufbuvbRsBbViWOLdbPoclY/edit)
+](https://docs.google.com/presentation/d/1OwpdpIn0jVSYkHc-CAfSqKI5lP5mM_CH/edit?slide=id.p1#slide=id.p1)
 ## Recorded Presentation
 
 Video link: To be added before final submission.
